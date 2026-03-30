@@ -1,4 +1,4 @@
-# CPS Event Accreditation
+# Sistema de Credenciamento CPS
 
 **Sistema de Credenciamento de Eventos — Centro Paula Souza**
 
